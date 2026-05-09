@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>SoloWay Technologies</title>
+<link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><rect width='32' height='32' rx='8' fill='%230f4c81'/><text x='50%' y='54%' dominant-baseline='middle' text-anchor='middle' font-family='Arial' font-weight='800' font-size='16' fill='%2300b4d8'>SW</text></svg>">
+</head>
+<body>
+
+<nav>
+  <div class="logo">Solo<span>Way</span></div>
+  <ul class="nav-links">
+    <li><a href="#about" data-uk="Про нас" data-en="About">Про нас</a></li>
+    <li><a href="#services" data-uk="Послуги" data-en="Services">Послуги</a></li>
+    <li><a href="#vacancies" data-uk="Вакансії" data-en="Vacancies">Вакансії</a></li>
+    <li><a href="#contacts" data-uk="Контакти" data-en="Contacts">Контакти</a></li>
+  </ul>
+  <div style="display:flex; align-items:center; gap:1rem;">
+    <button class="lang-toggle" onclick="toggleLang()" id="langBtn">
+      <span class="lang-option active" id="langUk">UA</span>
+      <span class="lang-divider">/</span>
+      <span class="lang-option" id="langEn">EN</span>
+    </button>
+    <a href="#vacancies" class="nav-cta" data-uk="Приєднатись" data-en="Join us">Приєднатись</a>
+  </div>
+</nav>
+
+<section class="hero">
+  <div class="hero-content">
+    <div class="hero-badge" data-uk="🇺🇦 Українська IT-компанія" data-en="🇺🇦 Ukrainian IT company">🇺🇦 Українська IT-компанія</div>
+    <h1 data-uk="Ми створюємо <span>цифрове майбутнє</span> разом" data-en="We build the <span>digital future</span> together">Ми створюємо <span>цифрове майбутнє</span> разом</h1>
+    <p data-uk="SoloWay Technologies — команда досвідчених розробників, що будує сучасне програмне забезпечення для клієнтів по всьому світу." data-en="SoloWay Technologies — a team of experienced developers building modern software for clients around the world.">SoloWay Technologies — команда досвідчених розробників, що будує сучасне програмне забезпечення для клієнтів по всьому світу.</p>
+    <div class="hero-btns">
+      <a href="#services" class="btn-primary" data-uk="Наші послуги" data-en="Our services">Наші послуги</a>
+      <a href="#contacts" class="btn-outline" data-uk="Зв'язатись з нами" data-en="Contact us">Зв'язатись з нами</a>
+    </div>
+  </div>
+</section>
+
+<div class="stats">
+  <div class="stat"><div class="stat-num">200+</div><div class="stat-label" data-uk="Спеціалістів" data-en="Specialists">Спеціалістів</div></div>
+  <div class="stat"><div class="stat-num">1500+</div><div class="stat-label" data-uk="Проєктів" data-en="Projects">Проєктів</div></div>
+  <div class="stat"><div class="stat-num">17+</div><div class="stat-label" data-uk="Років досвіду" data-en="Years of experience">Років досвіду</div></div>
+  <div class="stat"><div class="stat-num">800+</div><div class="stat-label" data-uk="Клієнтів" data-en="Clients">Клієнтів</div></div>
+</div>
+
+<section class="about" id="about">
+  <div class="about-grid">
+    <div>
+      <div class="section-label" data-uk="Про компанію" data-en="About us">Про компанію</div>
+      <h2 class="section-title" data-uk="Хто ми такі?" data-en="Who are we?">Хто ми такі?</h2>
+      <p class="section-sub" data-uk="SoloWay Technologies — українська IT-компанія, заснована у 2008 році в Івано-Франківську. Ми спеціалізуємось на розробці веб та мобільних додатків, хмарних рішень та DevOps-інфраструктури для клієнтів з США, Європи та України." data-en="SoloWay Technologies is a Ukrainian IT company founded in 2018 in Ivano-Frankivsk. We specialize in web and mobile development, cloud solutions and DevOps infrastructure for clients from the USA, Europe and Ukraine.">SoloWay Technologies — українська IT-компанія, заснована у 2008 році в Івано-Франківську. Ми спеціалізуємось на розробці веб та мобільних додатків, хмарних рішень та DevOps-інфраструктури для клієнтів з США, Європи та України.</p>
+      <p data-uk="Наша місія — створювати якісне програмне забезпечення, що вирішує реальні бізнес-задачі. Ми цінуємо кожного члена команди та інвестуємо в постійний розвиток наших фахівців." data-en="Our mission is to build quality software that solves real business problems. We value every team member and invest in the continuous development of our specialists." style="font-size:0.95rem; color: var(--muted); line-height:1.7;">Наша місія — створювати якісне програмне забезпечення, що вирішує реальні бізнес-задачі. Ми цінуємо кожного члена команди та інвестуємо в постійний розвиток наших фахівців.</p>
+    </div>
+    <div class="about-visual">
+      <div class="about-card">
+        <div class="about-card-title" data-uk="🚀 Технологічний стек" data-en="🚀 Technology stack">🚀 Технологічний стек</div>
+        <div class="about-card-text">Python, JavaScript, React, Node.js, Docker, Kubernetes, AWS, PostgreSQL</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-title" data-uk="🌍 Географія клієнтів" data-en="🌍 Client geography">🌍 Географія клієнтів</div>
+        <div class="about-card-text" data-uk="США, Велика Британія, Німеччина, Нідерланди, Україна та інші країни" data-en="USA, UK, Germany, Netherlands, Ukraine and other countries">США, Велика Британія, Німеччина, Нідерланди, Україна та інші країни</div>
+      </div>
+      <div class="about-card">
+        <div class="about-card-title" data-uk="🏆 Методологія" data-en="🏆 Methodology">🏆 Методологія</div>
+        <div class="about-card-text">Agile/Scrum, CI/CD, DevOps, Code Review, Test-Driven Development</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="services">
+  <div style="max-width:1100px; margin:0 auto;">
+    <div class="section-label" data-uk="Що ми робимо" data-en="What we do">Що ми робимо</div>
+    <h2 class="section-title" data-uk="Наші послуги" data-en="Our services">Наші послуги</h2>
+    <p class="section-sub" data-uk="Ми пропонуємо повний цикл розробки програмного забезпечення — від ідеї до підтримки." data-en="We offer a full software development cycle — from idea to support.">Ми пропонуємо повний цикл розробки програмного забезпечення — від ідеї до підтримки.</p>
+  </div>
+  <div class="services-grid">
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><polyline points="16 18 22 12 16 6"/><polyline points="8 6 2 12 8 18"/></svg>
+      </div>
+      <h3 data-uk="Розробка ПЗ" data-en="Software Development">Розробка ПЗ</h3>
+      <p data-uk="Веб та мобільні додатки, API, мікросервіси. Повний цикл від аналізу вимог до деплою." data-en="Web and mobile apps, APIs, microservices. Full cycle from requirements to deployment.">Веб та мобільні додатки, API, мікросервіси. Повний цикл від аналізу вимог до деплою.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><rect x="2" y="3" width="20" height="14" rx="2"/><line x1="8" y1="21" x2="16" y2="21"/><line x1="12" y1="17" x2="12" y2="21"/></svg>
+      </div>
+      <h3 data-uk="Хмарні рішення" data-en="Cloud Solutions">Хмарні рішення</h3>
+      <p data-uk="Розгортання та оптимізація інфраструктури на AWS, Azure та Google Cloud." data-en="Deployment and optimization of infrastructure on AWS, Azure and Google Cloud.">Розгортання та оптимізація інфраструктури на AWS, Azure та Google Cloud.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><circle cx="12" cy="12" r="10"/><line x1="2" y1="12" x2="22" y2="12"/><path d="M12 2a15.3 15.3 0 0 1 4 10 15.3 15.3 0 0 1-4 10 15.3 15.3 0 0 1-4-10 15.3 15.3 0 0 1 4-10z"/></svg>
+      </div>
+      <h3>DevOps</h3>
+      <p data-uk="CI/CD pipelines, контейнеризація Docker/Kubernetes, моніторинг та автоматизація." data-en="CI/CD pipelines, Docker/Kubernetes containerization, monitoring and automation.">CI/CD pipelines, контейнеризація Docker/Kubernetes, моніторинг та автоматизація.</p>
+    </div>
+    <div class="service-card">
+      <div class="service-icon">
+        <svg viewBox="0 0 24 24" fill="none" stroke="white" stroke-width="2"><path d="M12 20h9"/><path d="M16.5 3.5a2.121 2.121 0 0 1 3 3L7 19l-4 1 1-4L16.5 3.5z"/></svg>
+      </div>
+      <h3 data-uk="IT-консалтинг" data-en="IT Consulting">IT-консалтинг</h3>
+      <p data-uk="Аудит архітектури, технологічний стек, оптимізація процесів розробки." data-en="Architecture audit, technology stack, development process optimization.">Аудит архітектури, технологічний стек, оптимізація процесів розробки.</p>
+    </div>
+  </div>
+</section>
+
+<section class="vacancies" id="vacancies">
+  <div style="text-align:center; max-width:600px; margin:0 auto;">
+    <div class="section-label" data-uk="Кар'єра" data-en="Career">Кар'єра</div>
+    <h2 class="section-title" data-uk="Відкриті вакансії" data-en="Open positions">Відкриті вакансії</h2>
+    <p class="section-sub" data-uk="Приєднуйся до нашої команди! Ми шукаємо талановитих фахівців." data-en="Join our team! We are looking for talented specialists.">Приєднуйся до нашої команди! Ми шукаємо талановитих фахівців.</p>
+  </div>
+  <div class="vacancy-list">
+    <div class="vacancy-item">
+      <div class="vacancy-info">
+        <h4>Middle+ Python Backend Engineer (Django)</h4>
+        <div class="vacancy-tags">
+          <span class="tag tag-blue">Python</span>
+          <span class="tag tag-blue">Django</span>
+          <span class="tag tag-green">Remote</span>
+        </div>
+      </div>
+      <div class="vacancy-salary-block">
+        <div class="vacancy-salary-label" data-uk="Зарплата" data-en="Salary">Заробітна плата</div>
+        <div class="vacancy-salary" data-uk="За результатами співбесіди" data-en="Based on interview">За результатами співбесіди</div>
+      </div>
+      <a href="#contacts" class="vacancy-apply" data-uk="Подати заявку" data-en="Apply">Подати заявку</a>
+    </div>
+    <div class="vacancy-item">
+      <div class="vacancy-info">
+        <h4>Fullstack Developer (React + Firebase)</h4>
+        <div class="vacancy-tags">
+          <span class="tag tag-blue">React</span>
+          <span class="tag tag-blue">TypeScript</span>
+          <span class="tag tag-green">Remote</span>
+        </div>
+      </div>
+      <div class="vacancy-salary-block">
+        <div class="vacancy-salary" data-uk="Конкурентна заробітна плата" data-en="Competitive salary">Конкурентна заробітна плата</div>
+      </div>
+      <a href="#contacts" class="vacancy-apply" data-uk="Подати заявку" data-en="Apply">Подати заявку</a>
+    </div>
+    <div class="vacancy-item">
+      <div class="vacancy-info">
+        <h4>Middle+ Full Stack Engineer (Laravel / React)</h4>
+        <div class="vacancy-tags">
+          <span class="tag tag-blue">Laravel</span>
+          <span class="tag tag-blue">React</span>
+          <span class="tag tag-orange">Full Stack</span>
+          <span class="tag tag-orange">Middle+</span>
+        </div>
+      </div>
+      <div class="vacancy-salary-block">
+        <div class="vacancy-salary" data-uk="Обговорюється індивідуально" data-en="Discussed individually">Обговорюється індивідуально</div>
+      </div>
+      <a href="#contacts" class="vacancy-apply" data-uk="Подати заявку" data-en="Apply">Подати заявку</a>
+    </div>
+    <div class="vacancy-item">
+      <div class="vacancy-info">
+        <h4>Digital Marketer</h4>
+        <div class="vacancy-tags">
+          <span class="tag tag-blue">SEO</span>
+          <span class="tag tag-green">PPC</span>
+          <span class="tag tag-orange">SMM</span>
+          <span class="tag tag-orange">Content Marketing</span>
+        </div>
+      </div>
+      <div class="vacancy-salary-block">
+        <div class="vacancy-salary" data-uk="Залежить від рівня" data-en="Depends on level">Залежить від рівня</div>
+      </div>
+      <a href="#contacts" class="vacancy-apply" data-uk="Подати заявку" data-en="Apply">Подати заявку</a>
+    </div>
+  </div>
+</section>
+
+<section class="contacts" id="contacts">
+  <div class="section-label" style="color:var(--accent)" data-uk="Контакти" data-en="Contacts">Контакти</div>
+  <h2 class="section-title" data-uk="Зв'яжіться з нами" data-en="Get in touch">Зв'яжіться з нами</h2>
+  <p class="section-sub" data-uk="Маєте питання або хочете співпрацювати? Ми завжди відкриті до спілкування." data-en="Have questions or want to collaborate? We are always open to communication.">Маєте питання або хочете співпрацювати? Ми завжди відкриті до спілкування.</p>
+  <div class="contact-grid">
+    <div class="contact-card">
+      <div class="contact-card-label">EMAIL</div>
+      <div class="contact-card-value">hr@soloway.tech</div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-card-label" data-uk="САЙТ" data-en="WEBSITE">САЙТ</div>
+      <div class="contact-card-value">soloway.tech</div>
+    </div>
+    <div class="contact-card">
+      <div class="contact-card-label" data-uk="МІСТО" data-en="CITY">МІСТО</div>
+      <div class="contact-card-value" data-uk="Івано-Франківськ" data-en="Ivano-Frankivsk">Івано-Франківськ</div>
+    </div>
+  </div>
+  <a href="https://t.me/soloway_hr_bot" class="btn-primary" style="display:inline-block;" data-uk="Написати в HR-бот" data-en="Write to HR-bot">Написати в HR-бот</a>
+</section>
+
+<footer>
+  <div class="footer-logo">SoloWay Technologies</div>
+  <div class="footer-copy" data-uk="© 2025 SoloWay Technologies. Всі права захищені." data-en="© 2025 SoloWay Technologies. All rights reserved.">© 2025 SoloWay Technologies. Всі права захищені.</div>
+</footer>
+
+<script>
+let currentLang = 'uk';
+function toggleLang() {
+  currentLang = currentLang === 'uk' ? 'en' : 'uk';
+  document.documentElement.lang = currentLang;
+  document.getElementById('langUk').classList.toggle('active', currentLang === 'uk');
+  document.getElementById('langEn').classList.toggle('active', currentLang === 'en');
+  document.querySelectorAll('[data-uk]').forEach(el => {
+    const text = el.getAttribute('data-' + currentLang);
+    if (text) el.innerHTML = text;
+  });
+}
+</script>
+</body>
+</html>
